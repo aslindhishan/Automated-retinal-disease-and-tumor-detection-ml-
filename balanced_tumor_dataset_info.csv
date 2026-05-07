@@ -1,0 +1,978 @@
+image_path,label,split
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1466.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1620.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1548.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1578.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1831.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1591.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1907.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0929.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0015.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0193.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0152.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1816.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1562.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1800.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0935.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0007.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1891.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1984.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0387.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1851.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1992.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1979.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1431.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0670.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1373.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0576.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1221.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0745.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1418.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0012.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0101.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1522.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1504.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2011.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1753.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2003.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0225.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0810.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1391.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1776.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1509.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1164.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0840.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1359.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1778.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1656.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1502.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1523.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0994.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1661.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2016.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1988.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1677.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1945.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1644.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1886.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1830.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1158.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1355.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1759.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1592.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1634.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1357.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2025.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1602.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1532.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1736.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1812.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1680.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1695.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0045.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1713.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1631.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0219.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1716.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1594.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0523.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1777.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1754.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1914.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1637.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1930.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1672.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0947.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1793.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0369.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1565.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1832.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1113.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0849.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1709.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1408.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1572.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1855.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1890.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1660.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1039.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0082.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1726.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1722.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1707.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1865.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2012.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1362.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1585.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1520.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1654.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1688.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1698.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1378.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1549.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1030.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1469.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1706.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0345.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0794.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0053.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1356.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1742.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1492.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1995.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2005.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0269.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1412.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1557.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1823.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1818.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1605.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0717.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1512.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1970.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1857.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1641.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1906.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0366.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2000.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0279.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1710.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1838.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1997.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1543.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1950.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0893.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1673.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0828.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1705.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1479.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0563.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1771.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1902.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1727.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0708.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1441.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1683.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1486.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1617.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1694.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1949.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0035.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1497.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1481.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1871.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0059.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1063.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1384.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0980.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1912.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0378.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1539.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1477.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1589.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0030.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1514.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0529.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1657.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0458.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0083.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1036.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1733.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1798.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1503.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1664.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1401.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1426.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0979.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0663.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0894.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1758.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1118.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0234.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0839.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0852.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1684.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1932.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1715.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2014.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1528.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0577.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1968.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0875.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1609.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2028.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1748.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1994.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1586.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1443.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1150.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1433.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1214.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0520.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0244.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1366.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2018.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1544.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1444.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1380.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0283.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1678.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1939.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1374.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1450.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1910.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0727.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0103.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0166.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1561.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1404.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0133.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1840.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0680.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1848.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1815.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1954.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1606.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1472.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1130.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1577.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1853.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1598.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1655.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1447.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2023.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1965.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0781.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1252.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1023.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1929.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1762.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1587.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0362.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1176.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1718.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0746.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1639.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0422.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1908.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1579.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1903.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1931.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1475.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1621.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1072.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1834.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1487.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1828.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1885.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1750.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1913.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1764.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1896.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1190.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1499.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1846.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1901.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1429.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1449.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1547.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1636.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1711.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1629.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0062.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1819.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1612.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1007.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1825.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1640.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1700.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0776.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1435.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1540.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1566.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1496.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1604.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1859.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1360.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1625.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0940.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0403.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1957.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1465.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1346.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1681.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2031.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1406.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1541.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1510.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1473.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1409.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1905.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1348.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1494.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1452.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1911.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0614.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0299.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1597.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1956.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1856.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0830.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1083.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1702.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1107.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1489.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0302.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1880.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1377.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1163.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0018.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1936.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0026.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1457.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1350.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0413.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0964.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1226.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1693.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1623.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1820.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0712.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1249.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0079.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1573.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1860.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0647.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1895.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1761.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0102.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1462.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0653.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1455.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1803.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1858.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1556.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1419.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1671.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0040.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1919.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1809.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1789.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1786.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1383.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1691.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2020.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1942.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0696.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1944.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1371.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1948.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1580.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1649.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1169.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1424.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0684.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1827.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0782.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0863.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0669.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0959.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1398.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0742.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1056.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1799.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1807.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1833.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1985.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0260.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1935.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0759.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1332.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0515.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1607.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1624.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1978.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1570.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1484.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1689.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0952.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1999.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1567.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1982.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1632.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1069.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2007.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1395.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1099.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1046.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1478.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1839.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1714.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0109.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0801.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1402.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0181.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1511.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1928.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1264.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0701.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1454.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1817.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1630.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0348.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1468.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1804.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2017.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1863.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1246.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1025.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1650.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1114.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1500.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1335.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1870.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1796.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1959.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0605.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0429.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1874.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1437.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1737.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1869.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1363.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1235.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1368.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1385.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1663.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1633.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1752.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1448.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1446.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1669.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1743.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1595.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1619.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1719.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0002.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0948.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1614.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1958.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0505.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1920.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1975.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0097.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1563.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1769.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1813.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1770.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1537.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0213.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1386.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1527.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1622.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1991.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0173.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1998.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1538.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1456.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0354.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0818.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0187.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1933.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1638.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1967.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0141.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1966.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1721.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1690.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1696.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0439.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1000.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0242.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0246.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1451.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0565.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0289.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1396.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1735.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0205.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1801.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1810.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1864.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0376.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0022.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1459.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1868.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0761.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1569.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0877.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1837.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1765.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1325.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1850.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1767.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2022.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1108.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1712.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1990.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1861.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1485.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1453.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1878.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0112.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1879.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1615.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1781.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1463.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1065.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1679.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0942.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0771.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0125.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1533.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1255.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1835.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1575.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1491.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1498.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2019.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1989.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1516.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1394.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2021.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1626.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1482.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0740.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0914.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0393.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1961.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1316.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1724.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0906.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1974.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2002.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1845.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1181.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1365.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1427.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1969.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1915.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0616.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1756.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1571.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1802.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1670.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1917.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1627.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1136.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0464.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1460.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1922.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1501.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0215.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0383.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0983.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1893.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1976.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0005.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1940.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1747.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1076.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1519.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1440.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1782.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1647.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0923.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0889.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1745.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1420.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1091.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2004.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1784.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1526.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1774.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1388.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1442.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0096.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1159.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0611.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0739.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1583.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1471.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1518.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0553.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0604.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1734.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1872.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1675.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2026.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1751.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0044.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1953.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0301.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1590.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0332.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1785.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1369.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1495.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1397.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0306.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1881.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1564.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0344.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1805.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1668.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1728.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1464.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0709.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0546.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1058.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1493.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1842.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1925.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1439.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1417.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1098.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1749.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2001.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1653.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1795.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1376.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0250.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1507.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1938.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1667.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2030.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1843.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1285.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0582.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0199.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0084.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1980.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1536.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1934.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0313.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1367.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1535.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1588.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1052.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1381.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1882.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1981.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1228.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1983.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1542.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1613.jpg,Choroidal Osteoma (CO),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1434.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1852.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1361.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1963.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1513.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2008.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1847.jpg,Retinal Capillary Hemangioma (RCH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1483.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1746.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1053.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1790.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1110.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1772.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1303.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1829.jpg,Choroidal Hemangioma (CH),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1757.jpg,Uveal Melanoma (UM),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0136.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1470.jpg,Retinoblastoma (RB),train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0966.jpg,Normal,train
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1739.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0913.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1662.jpg,Choroidal Osteoma (CO),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1849.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1461.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1887.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1550.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1744.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0674.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1972.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1909.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1952.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1117.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1986.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0934.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1387.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1775.jpg,Choroidal Hemangioma (CH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0494.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1480.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1546.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1808.jpg,Choroidal Hemangioma (CH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0848.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1730.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1947.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1219.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1400.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0433.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1779.jpg,Choroidal Hemangioma (CH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1701.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1927.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1732.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1411.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1353.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2029.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1553.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1432.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1438.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0056.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1873.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1428.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1993.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1888.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1892.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0330.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1422.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1616.jpg,Choroidal Osteoma (CO),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1897.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1676.jpg,Choroidal Osteoma (CO),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1642.jpg,Choroidal Osteoma (CO),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1610.jpg,Choroidal Osteoma (CO),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1899.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1474.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1806.jpg,Choroidal Hemangioma (CH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1652.jpg,Choroidal Osteoma (CO),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0118.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0409.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1797.jpg,Choroidal Hemangioma (CH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1646.jpg,Choroidal Osteoma (CO),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1904.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2027.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1157.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1382.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0665.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0048.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1095.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0357.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1603.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0389.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1780.jpg,Choroidal Hemangioma (CH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2015.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1364.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1814.jpg,Choroidal Hemangioma (CH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1601.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1155.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0752.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1327.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1921.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2006.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1389.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1946.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0955.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1430.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1115.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1611.jpg,Choroidal Osteoma (CO),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1049.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1393.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0412.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1900.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0286.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0819.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1139.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1415.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1379.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0323.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0789.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1836.jpg,Choroidal Hemangioma (CH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0206.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1717.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1392.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1884.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0907.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1665.jpg,Choroidal Osteoma (CO),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1088.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1725.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0916.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1783.jpg,Choroidal Hemangioma (CH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1682.jpg,Choroidal Osteoma (CO),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1729.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0555.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2024.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1423.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0873.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1581.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0938.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1517.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1413.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1703.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1593.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1421.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0595.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1791.jpg,Choroidal Hemangioma (CH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1704.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0475.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1560.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1524.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0081.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0170.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1760.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1687.jpg,Choroidal Osteoma (CO),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1390.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1505.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1740.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1551.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1766.jpg,Uveal Melanoma (UM),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1174.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1628.jpg,Choroidal Osteoma (CO),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0735.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1854.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1015.jpg,Normal,valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1866.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1445.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1525.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1937.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1410.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1529.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1987.jpg,Retinal Capillary Hemangioma (RCH),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1358.jpg,Retinoblastoma (RB),valid
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1196.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0622.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1811.jpg,Choroidal Hemangioma (CH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0661.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1685.jpg,Choroidal Osteoma (CO),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1521.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0137.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1658.jpg,Choroidal Osteoma (CO),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0941.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1826.jpg,Choroidal Hemangioma (CH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1600.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0135.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1217.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0657.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1506.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1425.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1407.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1599.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1923.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0861.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1093.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1458.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1973.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1596.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1545.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1645.jpg,Choroidal Osteoma (CO),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0897.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1666.jpg,Choroidal Osteoma (CO),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0918.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1824.jpg,Choroidal Hemangioma (CH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1284.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1001.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2009.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1889.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0104.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1555.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1918.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1960.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1405.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1686.jpg,Choroidal Osteoma (CO),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1699.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1941.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1898.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1720.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1844.jpg,Choroidal Hemangioma (CH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0883.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0744.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0014.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1659.jpg,Choroidal Osteoma (CO),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0192.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0899.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1877.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1787.jpg,Choroidal Hemangioma (CH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0297.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1996.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1229.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1370.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1841.jpg,Choroidal Hemangioma (CH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1254.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2013.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1436.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1576.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1926.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1558.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1275.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1788.jpg,Choroidal Hemangioma (CH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1534.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1608.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0029.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1568.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1643.jpg,Choroidal Osteoma (CO),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1515.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0824.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1867.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_2010.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0356.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1768.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0600.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0880.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1955.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0975.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0339.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0223.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1559.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1508.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1240.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_1057.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1635.jpg,Choroidal Osteoma (CO),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1488.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1862.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0720.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1924.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1794.jpg,Choroidal Hemangioma (CH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1916.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0570.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1375.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1792.jpg,Choroidal Hemangioma (CH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1372.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1738.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1697.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1763.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1674.jpg,Choroidal Osteoma (CO),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1414.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1951.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0749.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1692.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1530.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1731.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1821.jpg,Choroidal Hemangioma (CH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1648.jpg,Choroidal Osteoma (CO),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1582.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1723.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0623.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1403.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0629.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1977.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1708.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1490.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1971.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1741.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1584.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1773.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1574.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0008.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1416.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1964.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1554.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0441.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Uveal Melanoma (UM)/image_1755.jpg,Uveal Melanoma (UM),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0645.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1894.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1943.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1962.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1651.jpg,Choroidal Osteoma (CO),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1876.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Osteoma (CO)/image_1618.jpg,Choroidal Osteoma (CO),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1531.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1476.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1875.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0488.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1552.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1467.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinal Capillary Hemangioma (RCH)/image_1883.jpg,Retinal Capillary Hemangioma (RCH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0655.jpg,Normal,test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Choroidal Hemangioma (CH)/image_1822.jpg,Choroidal Hemangioma (CH),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Retinoblastoma (RB)/image_1399.jpg,Retinoblastoma (RB),test
+/kaggle/input/retina-cancer-data/UWF Fundus Images of Intraocular Tumors/Normal/image_0415.jpg,Normal,test
